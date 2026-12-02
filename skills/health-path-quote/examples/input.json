@@ -1,0 +1,6 @@
+{
+  "page": "The probe calls /healthz on port 8080.",
+  "line": "/healthz",
+  "anchor": "probe",
+  "draft": "The probe calls /healthz."
+}
